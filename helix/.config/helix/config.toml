@@ -1,0 +1,13 @@
+theme = "catppuccin_mocha"
+
+[keys.normal]
+"_" = ["switch_to_lowercase"]
+"A-_" = ["switch_to_uppercase"]
+
+[keys.select]
+"_" = ["switch_to_lowercase"]
+"A-_" = ["switch_to_uppercase"]
+
+[editor]
+line-number = "relative"
+clipboard-provider = "wayland"

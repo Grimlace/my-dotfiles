@@ -23,8 +23,6 @@ $env.config = {
 
 # Aliases
 
-alias v = nvim
-
 alias ff = fzf
 alias grep = rg
 
@@ -34,12 +32,21 @@ alias cdf = zi
 alias lsa = ls -a 
 alias lsl = ls -l
 
-# Mise 
+# Functions
+
+def ll [path?: string] {
+    if ($path == null) { ls | sort-by type } else { ls $path | sort-by type }
+}
+
+def la [path?: string] {
+    if ($path == null) { ls -a | sort-by type } else { ls $path | sort-by type }
+}
+
 
 # Starship
 mkdir ($nu.data-dir | path join "vendor/autoload")
 starship init nu | save -f ($nu.data-dir | path join "vendor/autoload/starship.nu")
 
 # Zoxide 
-source ~/.zoxide.nu
 
+source "~/.cargo/env.nu"

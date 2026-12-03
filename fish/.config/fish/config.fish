@@ -2,12 +2,10 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
 
     set -g fish_greeting ""
-    set -x EDITOR nvim
-    set -x VISUAL nvim
+    set -x EDITOR helix
+    set -x VISUAL helix
 
     # Alias
-
-    alias v nvim
 
     alias ff fzf
 
@@ -15,7 +13,7 @@ if status is-interactive
     alias cdf zi
     alias grep rg
 
-    alias ls "eza --long --icons"
+    alias ls "eza --long --icons --group-directories-first"
     alias lsa "ls -a"
     alias lt "eza --long --icons --tree --level=2"
     alias lta "lt -a"
@@ -25,6 +23,8 @@ if status is-interactive
     starship init fish | source
     zoxide init fish | source
 end
+
+set -gx PATH /home/grim/.local/bin $PATH
 
 # Created by `pipx` on 2026-02-13 14:56:16
 set PATH $PATH /home/skarr/.local/bin

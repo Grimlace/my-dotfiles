@@ -6,7 +6,7 @@
 [[ $- != *i* ]] && return
 
 # Defaults
-export EDITOR="nvim"
+export EDITOR="helix"
 export VISUAL="$EDITOR"
 export SUDO_EDITOR="$EDITOR"
 
@@ -14,8 +14,6 @@ export SUDO_EDITOR="$EDITOR"
 export PATH=$HOME/.local/bin:$PATH
 
 # Aliases
-
-alias v="nvim"
 
 alias ff="fzf"
 
@@ -34,6 +32,7 @@ export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$ANDROID_HOME/emulator:$PATH
 export PATH=$ANDROID_HOME/platform-tools:$PATH
 export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
+export PATH="/home/grim/.local/bin:$PATH"
 
 # PS1='\[\e[38;5;208m\]\w\[\e[38;5;214m\]$(git branch --show-current 2>/dev/null | sed "s/^/ 󰊢 "/) λ  \[\e[0m\]'
 
@@ -43,3 +42,5 @@ eval "$(mise activate bash)"
 eval "$(starship init bash)"
 
 eval "$(zoxide init bash)"
+export PATH="$HOME/.local/bin:$PATH"
+. "$HOME/.rokit/env"

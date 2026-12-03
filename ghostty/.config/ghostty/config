@@ -1,7 +1,7 @@
 # ==========================
 # # The config file consists of simple key-value pairs,
 # # separated by equals signs.
-font-family="Maple Mono"
+font-family="Maple Mono" 
 font-family-italic="Maple Mono Italic"
 font-family-bold="Maple Mono Bold"
 
@@ -11,6 +11,12 @@ background-opacity = 0.95
 
 quit-after-last-window-closed = true
 confirm-close-surface = false
+font-feature = calt
+
+
+keybind = ctrl+equal=unbind
+keybind = ctrl++=unbind
+keybind = ctrl+-=unbind
 
 copy-on-select = false
 

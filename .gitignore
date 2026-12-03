@@ -3,3 +3,12 @@ ssh/.ssh/git_me
 *.pub
 known_hosts
 known_hosts.old
+# shell history (may contain secrets)
+nushell/.config/nushell/history.txt
+# editor/tool backups
+*.backup[0-9]*
+*.dmsbackup[0-9]*
+*.bak
+# font archives (fonts come from nixpkgs maple-mono.NF on NixOS)
+Fonts/*.zip
+Fonts/MapleMono-TTF-patch/

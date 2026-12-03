@@ -21,6 +21,12 @@
 $env.EDITOR = "nvim"
 $env.VISUAL = "nvim"
 
+$env.PATH = ($env.PATH | prepend /home/grim/.local/bin)
+$env.PATH = ($env.PATH | prepend /home/grim/.config/emacs/bin)
+$env.PATH = ($env.PATH | prepend $"($env.HOME)/.local/share/mise/shims")
+
 # Zoxide
 zoxide init nushell | save -f ~/.zoxide.nu
+
+source ~/.zoxide.nu
 
