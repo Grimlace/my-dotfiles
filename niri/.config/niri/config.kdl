@@ -2,6 +2,7 @@
 input {
     keyboard {
         xkb {
+            layout "latam"
             // You can set rules, model, layout, variant and options.
             // For more information, see xkeyboard-config(7).
 
