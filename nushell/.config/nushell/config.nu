@@ -50,3 +50,12 @@ starship init nu | save -f ($nu.data-dir | path join "vendor/autoload/starship.n
 # Zoxide 
 
 source "~/.cargo/env.nu"
+
+# direnv: per-project nix devShells (replaces mise)
+$env.config.hooks.pre_prompt = ($env.config.hooks.pre_prompt? | default [] | append {||
+    if (which direnv | is-empty) { return }
+    direnv export json | from json | default {} | load-env
+    if 'ENV_CONVERSIONS' in $env and 'PATH' in $env.ENV_CONVERSIONS {
+        $env.PATH = do $env.ENV_CONVERSIONS.PATH.from_string $env.PATH
+    }
+})

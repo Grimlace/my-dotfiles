@@ -2,8 +2,8 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
 
     set -g fish_greeting ""
-    set -x EDITOR helix
-    set -x VISUAL helix
+    set -x EDITOR (command -v hx; or command -v helix)
+    set -x VISUAL $EDITOR
 
     # Alias
 
@@ -19,7 +19,7 @@ if status is-interactive
     alias lta "lt -a"
 
     # Sources
-    mise activate fish | source
+    command -q direnv; and direnv hook fish | source
     starship init fish | source
     zoxide init fish | source
 end

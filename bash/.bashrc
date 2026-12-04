@@ -6,7 +6,7 @@
 [[ $- != *i* ]] && return
 
 # Defaults
-export EDITOR="helix"
+export EDITOR="$(command -v hx || command -v helix)"   # nixpkgs: hx, Arch: helix
 export VISUAL="$EDITOR"
 export SUDO_EDITOR="$EDITOR"
 
@@ -37,7 +37,7 @@ export PATH="/home/grim/.local/bin:$PATH"
 # PS1='\[\e[38;5;208m\]\w\[\e[38;5;214m\]$(git branch --show-current 2>/dev/null | sed "s/^/ 󰊢 "/) λ  \[\e[0m\]'
 
 # Evals
-eval "$(mise activate bash)"
+command -v direnv >/dev/null && eval "$(direnv hook bash)"
 
 eval "$(starship init bash)"
 

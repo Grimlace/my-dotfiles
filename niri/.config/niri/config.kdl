@@ -368,7 +368,7 @@ binds {
     Mod+return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
     Mod+Space hotkey-overlay-title="Application Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+B hotkey-overlay-title="Open browser" { spawn "helium"; }
-    Mod+V hotkey-overlay-title="Open file browser" { spawn-sh "env EDITOR=helix VISUAL=helix SUDO_EDITOR=helix hyprfm"; }
+    Mod+V hotkey-overlay-title="Open file browser" { spawn "kitty" "yazi"; }
 
     Mod+M hotkey-overlay-title="Browse Wallpapers" { spawn "dms" "ipc" "call" "dankdash" "wallpaper"; }
 
