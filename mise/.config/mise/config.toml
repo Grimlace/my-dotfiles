@@ -1,0 +1,11 @@
+[tools]
+"github:dmtrKovalenko/bashka" = "latest"
+go = "latest"
+java = "latest"
+node = "latest"
+odin = "dev-2026-10"
+opam = { version = "latest", asset_pattern = "opam-*-{gnu_arch}-{os}" }
+rust = "latest"
+typst = "latest"
+uv = "latest"
+zig = "0.17.0"
